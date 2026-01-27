@@ -131,7 +131,7 @@ WebtoonHub is a comprehensive webtoon platform that seamlessly integrates readin
 
 ```bash
 # Clone the repository
-git clone https://github.com/Pranshu1018/webtoon-hub.git
+git clone https://github.com/Pranshu1018/WebtoonHub.git
 
 # Navigate to project directory
 cd webtoon-hub
@@ -230,7 +230,7 @@ VITE_APP_VERSION=1.0.0
 
 ## 📞 Contact
 
-- **GitHub Repository**: [(https://github.com/Pranshu1018/WebtoonHub-Updated.git)]
+- **GitHub Repository**: [(https://github.com/Pranshu1018/WebtoonHub.git)]
 
 ---
 
