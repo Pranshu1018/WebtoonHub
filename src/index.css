@@ -74,6 +74,16 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
+/* Smooth transitions for slideshow */
+.slide-transition {
+  transition: opacity 0.7s ease-in-out, transform 0.7s ease-in-out;
+}
+
+/* Prevent layout shift */
+html, body {
+  overflow-x: hidden;
+}
+
   .dark {
     --background: 0 0% 4%;
     --foreground: 0 0% 98%;

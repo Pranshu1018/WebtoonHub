@@ -75,7 +75,7 @@ export function Navigation() {
               )}
               {user && (
                 <Link to="/publisher" className="text-muted-foreground hover:text-primary transition-all duration-300 relative group flex items-center">
-                  📝 Publish
+                   Publish
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
                 </Link>
               )}
@@ -85,7 +85,7 @@ export function Navigation() {
               </Link>
               {user && (
                 <Link to="/rewards" className="text-muted-foreground hover:text-primary transition-all duration-300 relative group flex items-center">
-                  🏆 Rewards
+                   Rewards
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
                 </Link>
               )}
@@ -97,12 +97,7 @@ export function Navigation() {
                 New Releases
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
               </Link>
-              {user && (
-                <Link to="/notifications" className="text-muted-foreground hover:text-primary transition-all duration-300 relative group">
-                  <Bell className="w-5 h-5" />
-                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
-                </Link>
-              )}
+              
             </div>
 
             {/* Search and Actions */}
