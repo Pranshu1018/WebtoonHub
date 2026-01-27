@@ -118,9 +118,6 @@ WebtoonHub is a comprehensive webtoon platform that seamlessly integrates readin
 ![Publisher Dashboard](./screenshots/dashboard.png)
 *Comprehensive creator analytics and management*
 
-### Mobile Experience
-![Mobile View](./screenshots/mobile.png)
-*Fully responsive design for all devices*
 
 ---
 
@@ -233,7 +230,7 @@ VITE_APP_VERSION=1.0.0
 
 ## 📞 Contact
 
-- **GitHub Repository**: [GitHub Repo URL]
+- **GitHub Repository**: [(https://github.com/Pranshu1018/WebtoonHub-Updated.git)]
 
 ---
 
