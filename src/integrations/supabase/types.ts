@@ -135,19 +135,22 @@ favorites: {
     id: string;
     created_at: string;
     user_id: string;
-    comic_id: string; // Add this foreign key
+    comic_id: string;
+    comic_slug: string;
   };
   Insert: {
     id?: string;
     created_at?: string;
     user_id: string;
-    comic_id: string; // Add this
+    comic_id: string;
+    comic_slug: string;
   };
   Update: {
     id?: string;
     created_at?: string;
     user_id?: string;
-    comic_id?: string; // Add this
+    comic_id?: string;
+    comic_slug?: string;
   };
   Relationships: [
     {

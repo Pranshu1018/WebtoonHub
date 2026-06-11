@@ -1,237 +1,163 @@
-# 🎭 WebtoonHub - Your Digital Comic Universe
+# 🎭 WebtoonHub - Digital Comic Platform
 
-*Discover, read, and create amazing webtoons in one seamless platform*
+A full-stack webtoon platform for reading and publishing digital comics, built with React, TypeScript, and Supabase.
 
----
-
-## 🎯 Problem Statement
-
-**The Challenge**
-- Comic readers face fragmented experiences across multiple platforms
-- Creators struggle with complex publishing workflows
-- No unified space for discovering diverse webtoon content
-- Limited community engagement features for comic enthusiasts
-
-**Why Current Solutions Fall Short**
-- Existing platforms are either reader-focused or creator-focused, rarely both
-- Complex upload processes discourage new creators
-- Poor mobile experiences and outdated UI/UX
-- Limited content discovery algorithms
+[![Live Demo](https://img.shields.io/badge/demo-live-success)]()
+[![License](https://img.shields.io/badge/license-MIT-blue)]()
 
 ---
 
-## 💡 Our Solution
+## ✨ Features
 
-**What We Built**
-WebtoonHub is a comprehensive webtoon platform that seamlessly integrates reading, publishing, and community features. Built with modern web technologies, it offers an intuitive interface for both consumers and creators of digital comics.
+### For Readers
+- Immersive comic reader with auto-scroll, zoom, and gestures
+- Reading progress tracking and bookmarking
+- Personalized favorites library
+- Trending and new releases discovery
 
-**How It Solves the Problem**
-- **Unified Experience**: Single platform for reading, publishing, and community interaction
-- **Smart Discovery**: AI-powered recommendations and trending content algorithms
-- **Creator-Friendly**: Streamlined upload process with CBZ support and bulk operations
-- **Responsive Design**: Flawless experience across all devices
-- **Real-time Features**: Live comments, ratings, and reading progress tracking
-
----
-
-## ✨ Key Features
-
-### 📚 For Readers
-- **Smart Reading Experience**: Auto-play, zoom controls, and customizable reading settings
-- **Progress Tracking**: Never lose your place with automatic bookmarking
-- **Personalized Library**: Save favorites and continue reading seamlessly
-- **Trending Discovery**: AI-curated content recommendations
-
-### 🎨 For Creators
-- **Bulk Upload Support**: Drag-and-drop CBZ file uploads with batch processing
-- **Episode Management**: Organize and schedule content releases
-- **Analytics Dashboard**: Track views, engagement, and audience growth
-- **Monetization Options**: Built-in support for creator rewards
-
-### 🔧 Technical Innovation
-- **Real-time Updates**: Live content synchronization using Supabase
-- **Optimized Performance**: Lazy loading and efficient image handling
-- **Modern UI/UX**: Smooth animations and responsive design with Tailwind CSS
-- **Type Safety**: Full TypeScript implementation for robust codebase
+### For Publishers
+- Bulk upload with CBZ file support
+- Episode management dashboard
+- Analytics and engagement tracking
+- Content scheduling
 
 ---
 
 ## 🛠 Tech Stack
 
-### Frontend
-- **React 18.3.1** - Modern component-based architecture
-- **TypeScript 5.5.3** - Type-safe development
-- **Vite 5.4.1** - Lightning-fast build tool
-- **Tailwind CSS 3.4.11** - Utility-first styling
-- **Framer Motion 12.23.12** - Smooth animations
-- **shadcn/ui** - Professional component library
-
-### Backend & Database
-- **Supabase** - Real-time database and authentication
-- **React Query 5.56.2** - Efficient data fetching and caching
-
-### Key Libraries & Tools
-- **React Router 7.8.0** - Client-side routing
-- **React Hook Form 7.53.0** - Form management
-- **Embla Carousel 8.3.0** - Smooth slider components
-- **React Dropzone 14.3.8** - File upload handling
-- **JSZip 3.10.1** - CBZ file processing
-- **Lucide React** - Modern icon library
+- **Frontend:** React 18, TypeScript, Tailwind CSS, Framer Motion
+- **Backend:** Supabase (PostgreSQL, Auth, Storage)
+- **Build:** Vite
+- **UI Components:** shadcn/ui
+- **Data Fetching:** React Query
 
 ---
 
-## 🏗 System Architecture
-
-```
-┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-│   Frontend     │    │   Supabase     │    │   Storage      │
-│   (React)      │◄──►│   Database      │◄──►│   (Images)     │
-│                │    │   & Auth        │    │                │
-└─────────────────┘    └─────────────────┘    └─────────────────┘
-         │                       │                       │
-         │                       │                       │
-         ▼                       ▼                       ▼
-┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-│   User         │    │   Real-time     │    │   Content       │
-│   Interface    │    │   Updates       │    │   Delivery      │
-└─────────────────┘    └─────────────────┘    └─────────────────┘
-```
-
-**Data Flow**
-1. **User Authentication** → Supabase Auth → Secure session management
-2. **Content Upload** → Client processing → Supabase Storage → Database metadata
-3. **Reading Experience** → Cached queries → Lazy loading → Progressive image delivery
-4. **Real-time Updates** → Supabase subscriptions → Live UI updates
-
----
-
-## 📸 Screenshots / Demo
-
-### Main Features
-<!-- Add your screenshots here -->
-![Homepage](./screenshots/homepage.png)
-*Main discovery interface with featured content*
-
-![Reader View](./screenshots/reader.png)
-*Immersive reading experience with controls*
-
-![Publisher Dashboard](./screenshots/dashboard.png)
-*Comprehensive creator analytics and management*
-
-
----
-
-## 🚀 Installation & Local Setup
+## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+ and npm installed
-- Git for version control
+- Node.js 18+
+- npm or yarn
+- Supabase account
 
-### Quick Start
+### Installation
 
 ```bash
-# Clone the repository
+# Clone repository
 git clone https://github.com/Pranshu1018/WebtoonHub.git
-
-# Navigate to project directory
-cd webtoon-hub
+cd webtoonhub
 
 # Install dependencies
 npm install
 
+# Set up environment variables
+cp .env.example .env
+# Edit .env with your Supabase credentials
+
 # Start development server
 npm run dev
-
-# Open browser to http://localhost:5173
 ```
+
+Open http://localhost:5173
 
 ### Build for Production
 
 ```bash
-# Build optimized version
 npm run build
-
-# Preview production build
 npm run preview
 ```
 
 ---
 
+## 🗄 Database Setup
+
+1. Create a new Supabase project
+2. Get your credentials from Settings → API
+3. Run `COMPLETE_DATABASE_SETUP.sql` in Supabase SQL Editor
+4. (Optional) Run `ADD_SAMPLE_DATA.sql` for test data
+
+---
+
+## 🌐 Deployment
+
+### Vercel (Recommended)
+
+```bash
+npm i -g vercel
+vercel --prod
+```
+
+**Important:** Set environment variables in Vercel dashboard:
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_ANON_KEY`
+
+### Other Platforms
+Works with Netlify, Cloudflare Pages, or any static hosting.
+
+---
+
+## 📖 Documentation
+
+- **GETTING_STARTED.md** - Detailed setup guide
+- **DEPLOYMENT_CHECKLIST.md** - Production deployment steps
+- **FEATURES.md** - Complete feature list
+- **RECRUITER_GUIDE.md** - Technical highlights for hiring managers
+
+---
+
 ## 🔐 Environment Variables
 
-Create a `.env` file in the root directory:
+Create `.env` file:
 
 ```env
-# Supabase Configuration
-VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
-
-# Optional: Custom Configuration
-VITE_APP_NAME=WebtoonHub
-VITE_APP_VERSION=1.0.0
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_key
 ```
 
 ---
 
-## 📖 Usage Instructions
+## 📁 Project Structure
 
-### For Readers
-1. **Browse Content**: Explore trending, new releases, or search by genre
-2. **Read Comics**: Click any comic to start reading with optimized viewer
-3. **Customize Experience**: Adjust reading settings, zoom, and playback options
-4. **Track Progress**: Your reading progress is automatically saved
-
-### For Creators
-1. **Sign Up**: Create an account and verify your email
-2. **Access Publisher**: Navigate to publisher dashboard
-3. **Upload Content**: Use drag-and-drop interface for CBZ files
-4. **Manage Episodes**: Organize, schedule, and monitor your content
-5. **View Analytics**: Track engagement and audience growth
-
----
-
-## 🧩 Challenges Faced & Learnings
-
-### Technical Challenges
-- **Image Optimization**: Implementing efficient lazy loading for large comic files
-- **Real-time Sync**: Managing concurrent updates without race conditions
-- **Mobile Performance**: Ensuring smooth animations on lower-end devices
-- **File Processing**: Handling various comic formats and CBZ extraction
-
-### Team Learnings
-- **Importance of User Testing**: Early feedback crucial for UX improvements
-- **Scalability Planning**: Database design decisions impact future growth
-- **Performance Budgeting**: Balancing features with load times
-- **Accessibility First**: Building inclusive interfaces from the start
+```
+webtoonhub/
+├── src/
+│   ├── components/      # React components
+│   ├── hooks/          # Custom React hooks
+│   ├── pages/          # Page components
+│   ├── integrations/   # Supabase client
+│   └── lib/            # Utilities
+├── supabase/
+│   └── migrations/     # Database migrations
+├── public/             # Static assets
+└── screenshots/        # App screenshots
+```
 
 ---
 
-## 🚀 Future Scope & Scalability
+## 🤝 Contributing
 
-### Core Features in Development
-- **Monetization & Rewards System**: Direct tipping, subscription models, and revenue sharing for creators
-- **Advanced Creator Analytics**: Deep insights into reader behavior, engagement patterns, and content performance
-- **Offline Reading Capabilities**: PWA functionality with downloadable content for offline access
-- **AI-Powered Recommendation System**: Personalized content discovery based on reading history and preferences
+Contributions welcome! Please:
 
-### Technical Enhancements
-- **Performance Optimization**: Enhanced caching strategies and image compression
-- **Mobile App Development**: Native iOS and Android applications
-- **Social Features**: User profiles, following creators, and community interaction
-- **Multi-language Support**: Global accessibility with localization
-
-### Long-term Vision
-- **Creator Marketplace**: Commission-based work and collaboration opportunities
-- **Collaborative Creation Tools**: Multi-author comic projects and shared workflows
-- **Global CDN Integration**: Worldwide content delivery for optimal performance
-- **Automated Content Moderation**: AI-powered content filtering and quality control
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push and open a PR
 
 ---
 
-## 📞 Contact
+## 📝 License
 
-- **GitHub Repository**: [(https://github.com/Pranshu1018/WebtoonHub.git)]
+MIT License - see LICENSE file
+
+---
+
+## 👥 Contact
+
+- **GitHub:** [Pranshu1018](https://github.com/Pranshu1018)
+- **Repository:** [WebtoonHub](https://github.com/Pranshu1018/WebtoonHub)
 
 ---
 
 *Built with ❤️ for the webtoon community*
+
+**Version:** 1.0.0

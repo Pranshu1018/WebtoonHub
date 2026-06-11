@@ -12,3 +12,8 @@ Allow: /
 
 User-agent: *
 Allow: /
+Disallow: /auth
+Disallow: /publisher
+Disallow: /profile
+
+Sitemap: https://webtoonhub.com/sitemap.xml
